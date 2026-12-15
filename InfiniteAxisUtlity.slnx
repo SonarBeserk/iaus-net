@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="common/common.csproj" />
+  <Project Path="editor.Desktop/editor.Desktop.csproj" />
+  <Project Path="editor/editor.csproj" />
+  <Project Path="testapp/testapp.csproj" />
+</Solution>
